@@ -302,3 +302,23 @@ input[type="radio"] {
   color: #ffffff !important;
 }
 /* hacks-guide change end: add button styles */
+
+/* hacks-guide change begin: fix nested tab appearance */
+/* Reduce the distance between upper and lower tabs */
+.tab-container .tab-container {
+  margin-top: -10px;
+}
+
+/* Make outer wrapper tabs completely transparent with tight spacing */
+.tab-container:has(.tab-container) > section > .tab {
+  border: none;
+  background: transparent;
+  padding: 4px 0 0 0;
+  margin-top: 4px;
+}
+
+/* Add breathing room below the entire tab group before the next heading */
+.tab-container {
+  margin-bottom: 12px;
+}
+/* hacks-guide change end: fix nested tab appearance */
