@@ -190,21 +190,23 @@ input[type="radio"] {
 /* hacks-guide change start: add grid cards */
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
   grid-auto-rows: 1fr;
   grid-gap: 1rem;
   align-items: stretch;
 
   .card {
     padding: 0 1rem 0rem;
-    border: 10px solid var(--vp-c-gray-soft);
-    border-radius: 0.25rem;
+    background-color: var(--vp-c-bg-soft);
+    border: 1px solid var(--vp-c-divider);
+    border-radius: 12px;
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
 
     > .custom-block:last-child {
       margin-top: auto;
-      padding-top: 0.5rem;
+      padding-top: 0.75rem;
     }
 
     h1, h2, h3, h4, h5, h6 {
